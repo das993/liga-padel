@@ -182,5 +182,28 @@
     "pos": 1
    }
   ]
+ },
+ {
+  "fecha": "2026-11-28",
+  "juego": "Hilo",
+  "peso": 0.5,
+  "res": [
+   {
+    "p": "Darío",
+    "pos": 2
+   },
+   {
+    "p": "Fran",
+    "pos": 4
+   },
+   {
+    "p": "Danis",
+    "pos": 3
+   },
+   {
+    "p": "DanRain",
+    "pos": 1
+   }
+  ]
  }
 ]
