@@ -205,5 +205,28 @@
     "pos": 1
    }
   ]
+ },
+ {
+  "fecha": "2026-11-28",
+  "juego": "Pelusas",
+  "peso": 0.5,
+  "res": [
+   {
+    "p": "Darío",
+    "pos": 4
+   },
+   {
+    "p": "Fran",
+    "pos": 2
+   },
+   {
+    "p": "Danis",
+    "pos": 1
+   },
+   {
+    "p": "DanRain",
+    "pos": 3
+   }
+  ]
  }
 ]
