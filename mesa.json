@@ -251,5 +251,28 @@
     "pos": 2
    }
   ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "juego": "Exploting kittens",
+  "peso": 0.5,
+  "res": [
+   {
+    "p": "Darío",
+    "pos": 1
+   },
+   {
+    "p": "Fran",
+    "pos": 4
+   },
+   {
+    "p": "Danis",
+    "pos": 3
+   },
+   {
+    "p": "DanRain",
+    "pos": 2
+   }
+  ]
  }
 ]
